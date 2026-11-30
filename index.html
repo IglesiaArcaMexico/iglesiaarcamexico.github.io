@@ -72,6 +72,13 @@
   .fotos img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
   .fotos a:hover img{transform:scale(1.04)}
   @media (max-width:600px){.fotos{grid-template-columns:repeat(2,1fr)}}
+  .predica{background:var(--blanco);border:1px solid var(--linea);border-radius:12px;padding:24px;margin-bottom:28px}
+  .predica .fecha{margin:0 0 4px;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--caramelo,#98734C)}
+  .predica h3{margin:0 0 16px;font-weight:600;color:var(--oxford)}
+  .predica video{width:100%;aspect-ratio:16/9;border-radius:10px;background:#1C1C1C;display:block}
+  .predica h4{margin:24px 0 12px;font-weight:600;color:var(--cafe)}
+  .predica .fotos{grid-template-columns:repeat(4,1fr)}
+  @media (max-width:600px){.predica{padding:16px}.predica .fotos{grid-template-columns:repeat(2,1fr)}}
   .mapa{aspect-ratio:16/9;background:var(--beige);border-radius:12px;display:grid;place-items:center;color:var(--cafe)}
 
   footer{background:var(--cafe);color:var(--marfil);text-align:center;padding:40px 0;font-size:15px}
@@ -158,8 +165,18 @@
     <div class="wrap">
       <h2>Enseñanza</h2>
       <p class="sub">Prédicas y estudios bíblicos</p>
-      <div class="grid">
-        <div><div class="video">Video de YouTube</div><p><strong>Prédica más reciente</strong><br><span class="pendiente">[Título y fecha]</span></p></div>
+      <!-- Prédica del domingo 29 de noviembre de 2026 -->
+      <article class="predica" id="predica-2026-11-29">
+        <p class="fecha">Domingo 29 de noviembre de 2026</p>
+        <h3>Prédica</h3>
+        <video controls preload="metadata" playsinline poster="video/predica-2026-11-29.jpg">
+          <source src="video/predica-2026-11-29.mp4" type="video/mp4">
+          Tu navegador no puede mostrar este video.
+        </video>
+        <h4>Fotos del día</h4>
+        <div class="fotos"><a href="img/predicas/2026-11-29/foto-01.jpg" target="_blank"><img src="img/predicas/2026-11-29/foto-01.jpg" alt="Alabanza al inicio de la reunión" loading="lazy"></a><a href="img/predicas/2026-11-29/foto-02.jpg" target="_blank"><img src="img/predicas/2026-11-29/foto-02.jpg" alt="Equipo de alabanza" loading="lazy"></a><a href="img/predicas/2026-11-29/foto-03.jpg" target="_blank"><img src="img/predicas/2026-11-29/foto-03.jpg" alt="Congregación en alabanza" loading="lazy"></a><a href="img/predicas/2026-11-29/foto-04.jpg" target="_blank"><img src="img/predicas/2026-11-29/foto-04.jpg" alt="Músicos durante la alabanza" loading="lazy"></a><a href="img/predicas/2026-11-29/foto-05.jpg" target="_blank"><img src="img/predicas/2026-11-29/foto-05.jpg" alt="Enseñanza de la Palabra" loading="lazy"></a><a href="img/predicas/2026-11-29/foto-06.jpg" target="_blank"><img src="img/predicas/2026-11-29/foto-06.jpg" alt="Escuchando la prédica" loading="lazy"></a><a href="img/predicas/2026-11-29/foto-07.jpg" target="_blank"><img src="img/predicas/2026-11-29/foto-07.jpg" alt="Alabanza y adoración" loading="lazy"></a><a href="img/predicas/2026-11-29/foto-08.jpg" target="_blank"><img src="img/predicas/2026-11-29/foto-08.jpg" alt="Momento de adoración" loading="lazy"></a></div>
+      </article>
+      <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr))">
         <div><div class="video">Video de YouTube</div><p><strong>Estudio bíblico</strong><br><span class="pendiente">[Título y fecha]</span></p></div>
       </div>
     </div>
